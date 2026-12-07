@@ -1,0 +1,21 @@
+================================================================================
+fundamentals OF COMPUTER SCIENCE (FCS) - PRACTICAL 12
+================================================================================
+
+
+EXPERIMENT NO.: 12
+TITLE         : Understanding Virtualization by Creating and Using a Virtual Machine
+
+AIM:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+CONCEPT USED:
+Type-1 vs Type-2 hypervisors (Oracle VirtualBox), hardware virtualization extensions (VT-x/AMD-V), virtual disk/RAM allocation, and guest OS execution.
+
+SOURCE / COMMAND FILE(S):
+practical_12_virt_commands.txt
+
+Sample Output:
+$ systemd-detect-virt
+oracle
+================================================================================

@@ -1,0 +1,20 @@
+================================================================================
+fundamentals OF COMPUTER SCIENCE (FCS) - PRACTICAL 08
+================================================================================
+
+EXPERIMENT NO.: 8
+TITLE         : Basic Linux Command-Line Operations for File Management, Navigation, Viewing & Help
+
+AIM:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+CONCEPT USED:
+Combining terminal navigation, file inspection (head, tail, wc, less), and built-in documentation flags (--help, man, info).
+
+SOURCE / COMMAND FILE(S):
+practical_08_commands.txt
+
+Sample Output:
+$ wc numbers.txt
+ 15  15 36 numbers.txt
+================================================================================

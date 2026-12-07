@@ -1,0 +1,13 @@
+# Practical 07: Fundamental Git Operations
+
+mkdir git_local_demo
+cd git_local_demo
+git init
+git config user.name "Bhoomi Garg"
+git config user.email "bhoomi0108.becse26@chitkara.edu.in"
+echo "# FCS Git Lab" > README.md
+git status
+git add README.md
+git commit -m "Initial commit: Add README.md"
+git log
+git log --oneline

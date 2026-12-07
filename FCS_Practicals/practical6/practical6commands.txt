@@ -1,0 +1,7 @@
+# Practical 06: Memory Monitoring Commands
+
+free
+free -m
+free -h
+vmstat
+vmstat 1 3

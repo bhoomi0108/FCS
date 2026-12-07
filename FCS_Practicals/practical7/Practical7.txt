@@ -1,0 +1,21 @@
+================================================================================
+fundamentals OF COMPUTER SCIENCE (FCS) - PRACTICAL 07
+================================================================================
+
+EXPERIMENT NO.: 7
+TITLE         : Basic Concepts of Version Control and Fundamental Git Operations
+
+AIM:
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.
+
+CONCEPT USED:
+Distributed version control workflow: working directory -> staging area (git add) -> local repository (git commit), and inspecting history via git status and git log.
+
+SOURCE / COMMAND FILE(S):
+practical_07_git_commands.txt
+
+Sample Output:
+Initialized empty Git repository in /home/Bhoomi337/git_local_demo/.git/
+[main (root-commit) a1b2c3d] Initial commit: Add README.md
+ 1 file changed, 1 insertion(+)
+================================================================================

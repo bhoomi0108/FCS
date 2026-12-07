@@ -1,0 +1,25 @@
+================================================================================
+fundamentals OF COMPUTER SCIENCE (FCS) - PRACTICAL 04
+================================================================================
+
+
+EXPERIMENT NO.: 4
+TITLE         : Basic and User Status Commands in Linux
+
+AIM:
+Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
+
+CONCEPT USED:
+Inspecting user identity, logged-in sessions, kernel/OS architecture, system uptime, memory availability, terminal device, and manual documentation.
+
+SOURCE / COMMAND FILE(S):
+practical_04_commands.txt
+
+Sample Output:
+$ whoami
+bhoomi
+$ id
+uid=1000(bhoomi) gid=1000(bhoomi) groups=1000(bhoomi),27(sudo)
+$ uname -s
+Linux
+================================================================================

@@ -1,0 +1,23 @@
+================================================================================
+fundamentals OF COMPUTER SCIENCE (FCS) - PRACTICAL 02
+================================================================================
+
+
+EXPERIMENT NO.: 2
+TITLE         : Basic Commands of Linux OS (Navigation, File Manipulation, Viewing & Command Location)
+
+AIM:
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm), and Viewing (cat, less), whereis, whatis and their options
+
+CONCEPT USED:
+Linux filesystem navigation, creating, copying, moving, deleting files, viewing file contents, and locating binaries/manual descriptions.
+
+SOURCE / COMMAND FILE(S):
+practical_02_commands.txt
+
+Sample Output:
+$ whereis gcc
+gcc: /usr/bin/gcc /usr/lib/gcc /usr/share/man/man1/gcc.1.gz
+$ whatis ls
+ls (1)               - list directory contents
+================================================================================

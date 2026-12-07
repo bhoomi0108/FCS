@@ -1,0 +1,21 @@
+================================================================================
+fundamentals OF COMPUTER SCIENCE (FCS) - PRACTICAL 09
+================================================================================
+
+
+EXPERIMENT NO.: 9
+TITLE         : Creating and Managing a GitHub Repository and Synchronizing Local & Remote Repositories
+
+AIM:
+To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands
+
+CONCEPT USED:
+Connecting a local Git repository to a remote GitHub origin using git remote add, pushing local commits with git push, and fetching/merging remote changes via git pull.
+
+SOURCE / COMMAND FILE(S):
+practical_09_github_commands.txt
+
+Sample Output:
+origin  https://github.com/bhoomi0108/FCS-Practicals.git (fetch)
+origin  https://github.com/bhoomi0108/FCS-Practicals.git (push)
+================================================================================

@@ -1,0 +1,6 @@
+# Practical 12: Virtualization Environment Verification
+
+systemd-detect-virt
+lscpu
+lspci
+free -h
