@@ -1,0 +1,18 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 12
+Lab No.      : 26-28
+
+Aim:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+Requirements:
+VirtualBox or VMware, Ubuntu ISO image
+
+Procedure:
+  1. Install VirtualBox; create a new VM (name, type Linux, RAM, virtual disk).
+  2. Attach the Ubuntu ISO, start the VM and install the guest OS.
+  3. Run practical12_virtualization_check.sh on the host and inside the guest to compare results.
+  4. Try VM snapshots and Guest Additions.
+
+Source files in this folder:
+  - practical12_virtualization_check.sh

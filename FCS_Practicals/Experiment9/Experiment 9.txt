@@ -1,0 +1,18 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 9
+Lab No.      : 20-21
+
+Aim:
+To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+
+Requirements:
+Linux, Git, GitHub account, Personal Access Token
+
+Procedure:
+  1. Create a new empty repository on GitHub.
+  2. Edit REMOTE_URL, GIT_NAME and GIT_EMAIL in practical9_github_sync.sh
+  3. chmod +x practical9_github_sync.sh; ./practical9_github_sync.sh
+  4. Observe git remote add, push, pull and clone; verify the files on the GitHub website.
+
+Source files in this folder:
+  - practical9_github_sync.sh

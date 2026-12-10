@@ -1,0 +1,17 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 10
+Lab No.      : 22-23
+
+Aim:
+To understand the basic concepts of cloud computing, including cloud service models (IaaS, PaaS, SaaS) and deployment models through hands-on activities.
+
+Requirements:
+Browser, free-tier account on a cloud provider (AWS / Azure / Google Cloud)
+
+Procedure:
+  1. Run practical10_cloud_models.sh to view the model summary.
+  2. Hands-on: explore the cloud provider console and identify one IaaS, one PaaS and one SaaS service.
+  3. Note the public, private, hybrid and community deployment models.
+
+Source files in this folder:
+  - practical10_cloud_models.sh

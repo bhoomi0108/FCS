@@ -1,0 +1,18 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 11
+Lab No.      : 24-25
+
+Aim:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+Requirements:
+Cloud provider free-tier account, SSH client
+
+Procedure:
+  1. Create a VM instance in the cloud console (choose Ubuntu image, small instance type, create key pair, allow SSH port 22).
+  2. Connect: ssh -i <key>.pem ubuntu@<public-ip>
+  3. Copy and run practical11_vm_operations.sh on the VM.
+  4. Stop/terminate the VM afterwards to avoid charges.
+
+Source files in this folder:
+  - practical11_vm_operations.sh

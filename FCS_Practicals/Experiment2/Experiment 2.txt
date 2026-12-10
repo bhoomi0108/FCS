@@ -1,0 +1,17 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 2
+Lab No.      : 3-4
+
+Aim:
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm), and Viewing (cat, less, where is, what is) and their options.
+
+Requirements:
+Linux terminal
+
+Procedure:
+  1. Make the script executable: chmod +x practical2_basic_commands.sh
+  2. Run it: ./practical2_basic_commands.sh
+  3. Observe ls options (-l, -a, -lh, -R), cp, mv, rm, cat, less, whereis and whatis.
+
+Source files in this folder:
+  - practical2_basic_commands.sh

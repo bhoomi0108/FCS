@@ -1,0 +1,17 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 8
+Lab No.      : 17-19
+
+Aim:
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+Requirements:
+Linux terminal
+
+Procedure:
+  1. chmod +x practical8_cli_file_management.sh
+  2. ./practical8_cli_file_management.sh
+  3. Observe touch, cat, head, tail, wc, grep, cp, mv, find, --help, man and type.
+
+Source files in this folder:
+  - practical8_cli_file_management.sh

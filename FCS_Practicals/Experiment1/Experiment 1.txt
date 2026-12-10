@@ -1,0 +1,23 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 1
+Lab No.      : 1-2
+
+Aim:
+a) Installation: Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program
+c) Time stamping, Automating the execution using makefile.
+
+Requirements:
+Linux (Ubuntu), GCC compiler, make, terminal
+
+Procedure:
+  1. Install and configure Linux (dual boot / VirtualBox / WSL) and customise it (theme, terminal, updates: sudo apt update && sudo apt upgrade).
+  2. Check GCC: gcc --version
+  3. Compile: gcc practical1_hello.c -o hello   then run: ./hello
+  4. Automate with make using the provided Makefile: make, make run, make clean
+  5. Run practical1_timestamp.sh (chmod +x practical1_timestamp.sh; ./practical1_timestamp.sh) to see time-stamped build and run.
+
+Source files in this folder:
+  - practical1_hello.c
+  - Makefile
+  - practical1_timestamp.sh

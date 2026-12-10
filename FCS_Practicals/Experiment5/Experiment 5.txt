@@ -1,0 +1,18 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 5
+Lab No.      : 9-10
+
+Aim:
+Write programs to create and manage processes using system calls such as fork(), exec(), and wait(). Study parent-child relationships and process lifecycle behaviour in Linux.
+
+Requirements:
+Linux, GCC compiler
+
+Procedure:
+  1. Compile: gcc practical5_process.c -o process
+  2. Run: ./process
+  3. Note the PID/PPID of parent and children, the exit status read by wait(), and how exec() replaces the child with 'ls -l'.
+  4. In another terminal during sleep, observe with: ps -ef | grep process
+
+Source files in this folder:
+  - practical5_process.c

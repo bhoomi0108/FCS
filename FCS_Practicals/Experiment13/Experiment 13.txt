@@ -1,0 +1,18 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 13
+Lab No.      : 29-30
+
+Aim:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat and free.
+
+Requirements:
+Linux terminal; sudo apt install htop sysstat
+
+Procedure:
+  1. chmod +x practical13_system_monitoring.sh
+  2. ./practical13_system_monitoring.sh
+  3. Run top and htop interactively and note CPU%, MEM% and load average.
+  4. Compare vmstat, iostat and free outputs while a heavy program is running.
+
+Source files in this folder:
+  - practical13_system_monitoring.sh

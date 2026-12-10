@@ -1,0 +1,17 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 3
+Lab No.      : 5-6
+
+Aim:
+Execute Directory-oriented commands: cd, pwd, mkdir, rmdir and their options.
+
+Requirements:
+Linux terminal
+
+Procedure:
+  1. chmod +x practical3_directory_commands.sh
+  2. ./practical3_directory_commands.sh
+  3. Observe mkdir -p, rmdir -p, cd .., cd -, cd ~ and pwd.
+
+Source files in this folder:
+  - practical3_directory_commands.sh

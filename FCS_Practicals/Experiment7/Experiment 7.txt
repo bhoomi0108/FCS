@@ -1,0 +1,17 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 7
+Lab No.      : 14-16
+
+Aim:
+To understand the basic concepts of version control and perform fundamental Git operations such as repository creation, staging, committing, and viewing commit history.
+
+Requirements:
+Linux, Git (sudo apt install git)
+
+Procedure:
+  1. Edit GIT_NAME and GIT_EMAIL in practical7_git_basics.sh
+  2. chmod +x practical7_git_basics.sh; ./practical7_git_basics.sh
+  3. Observe git init, status, add, commit, diff, log.
+
+Source files in this folder:
+  - practical7_git_basics.sh

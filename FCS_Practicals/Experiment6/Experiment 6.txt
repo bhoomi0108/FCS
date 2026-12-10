@@ -1,0 +1,19 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 6
+Lab No.      : 11-13
+
+Aim:
+Implement Linux memory management commands: Overview, free, vmstat, Memory Allocation System Calls (malloc, sbrk). Analyse how memory is allocated and utilized by running processes.
+
+Requirements:
+Linux, GCC compiler
+
+Procedure:
+  1. Compile: gcc practical6_memory.c -o memory   and run: ./memory
+  2. Observe the program break (heap end) change with malloc, realloc and sbrk.
+  3. Run the commands script: chmod +x practical6_memory_commands.sh; ./practical6_memory_commands.sh
+  4. Analyse free, vmstat and /proc/<pid>/status (VmSize, VmRSS).
+
+Source files in this folder:
+  - practical6_memory.c
+  - practical6_memory_commands.sh

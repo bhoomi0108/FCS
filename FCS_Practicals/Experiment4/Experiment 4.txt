@@ -1,0 +1,17 @@
+Subject      : Fundamentals of Computer Science (FCS) - 26CSE0107
+Practical No.: 4
+Lab No.      : 7-8
+
+Aim:
+Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options.
+
+Requirements:
+Linux terminal
+
+Procedure:
+  1. chmod +x practical4_status_commands.sh
+  2. ./practical4_status_commands.sh
+  3. Run su, sudo, reboot and clear manually in the terminal (they change user/system state).
+
+Source files in this folder:
+  - practical4_status_commands.sh
