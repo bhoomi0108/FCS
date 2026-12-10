@@ -1,8 +1,0 @@
-# Practical 11: Cloud VM Configuration & Basic Linux Operations
-
-hostname
-ip -brief address
-systemctl status ssh
-sudo apt update
-df -h /
-ls -la

@@ -1,7 +1,0 @@
-# Practical 13: Linux System Performance Monitoring
-
-free -h
-vmstat 1 3
-top
-htop
-iostat -xz 1 1
